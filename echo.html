@@ -52,7 +52,7 @@
       .formatToParts(now).forEach(function (x) { p[x.type] = +x.value; });
     var y = p.year, m = p.month, d = p.day;
     if (m === 10 && d === 31) return "halloween";
-    if (m === 12 && d >= 24) return "christmas";
+    if (m === 12 && d >= 21) return "christmas";
     if (m === 1 && d === 1) return "newyear";
     // Thanksgiving: Wed before 4th Thu of Nov through the following Mon
     var dow = new Date(Date.UTC(y, 10, 1)).getUTCDay();
