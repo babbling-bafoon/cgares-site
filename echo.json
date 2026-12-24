@@ -1,8 +1,8 @@
 {
-  "level": 4,
-  "name": "Elevated Alert",
-  "summary": "NWS Des Moines Blizzard Warning for Cerro Gordo County, in effect 0000 CT Dec 23 through 0600 CT Dec 24.",
-  "updated": "2026-12-23T00:00:52-06:00",
+  "level": 5,
+  "name": "Normal / Routine",
+  "summary": "NWS Des Moines canceled the Blizzard Warning for Cerro Gordo County at 0015 CT Thursday, Dec 24. No winter warning or watch remains in effect.",
+  "updated": "2026-12-24T06:01:22-06:00",
   "updated_by": "CGARES Duty Officer",
-  "last_checked": "2026-12-24T05:25:42-06:00"
+  "last_checked": "2026-12-24T06:01:22-06:00"
 }
