@@ -88,7 +88,15 @@
         document.getElementById("lvl").textContent = "Echo " + e.level;
         decorate(b, e.level);
         document.getElementById("name").textContent = e.name;
-        document.getElementById("sum").textContent = e.summary || "";
+        // Echo 5: show the summary for 24 h after the level was set, then hide it.
+        var sumEl = document.getElementById("sum");
+        var sumText = e.summary || "";
+        if (String(e.level) === "5") {
+          var updMs = e.updated ? Date.parse(e.updated) : NaN;
+          if (isNaN(updMs) || (Date.now() - updMs) >= 24 * 60 * 60 * 1000) sumText = "";
+        }
+        sumEl.textContent = sumText;
+        sumEl.style.display = sumText ? "" : "none";
         document.getElementById("upd").textContent =
           e.updated ? "Level set " + fmt(new Date(e.updated)) : "";
         // last_checked: refreshed by Duty Officer each brief; level unchanged
